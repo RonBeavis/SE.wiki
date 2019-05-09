@@ -126,10 +126,11 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 `"ys": [174112, 245149,  ... , 887446, 1002473]` # neutral mass of y ions<br />
 `}`<br />
 
+Once a line from the kernel file has been read, the peptide sequence is analyzed to determine all of the possible parent masses that can be generated from the modified versions of the peptide, based on the modifications specified by the "mod v" (variable) and "mod p" (fixed) parameters. A list of spectra within the parent mass tolerance matching each of those possibilities is constructed and each combination of modifications and spectra are checked and the number of fragment ions that match the calculated peptide ions is calculated. If the match is above a threshold (&gte 5), the match is recorded as a potential PSM to be used by _perform_ids()_, which determines the final PSM assignments.
 
 ## perform_ids.py
 
-The final work of PSM assignment is carried out using _perform_ids(). A list of spectra and the kernels associated with each spectrum is passed to the method. The spectra are processed one at a time, with all of the kernels associated with the spectra scored. The kernels with the best score for a spectrum (including the number of fragment ions matched and the fraction of the ion intensity matched) are reported as a list of PSMs.
+The final work of PSM assignment is carried out using _perform_ids()_. A list of spectra and the kernels associated with each spectrum is passed to the method. The spectra are processed one at a time, with all of the kernels associated with the spectra scored. The kernels with the best score for a spectrum (including the number of fragment ions matched and the fraction of the ion intensity matched) are reported as a list of PSMs.
 
 Identification scoring is based on the results returned by _score_id()_. At the moment, the number of ions and the summed intensity matched by a kernel entry are calculated by this method.
 
