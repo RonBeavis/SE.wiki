@@ -11,11 +11,11 @@ The project was designed to execute the identification process in discrete steps
 4. perform the identification scoring algorithm (_perform_ids.py_); and
 5. output the results and perform statistical filtering (_display_ids.py_).
 
-The sequencing of these steps and passing information from one step to the next is done in the main() method of _se.py_.
+The sequencing of these steps and passing information from one step to the next is done in the _main()_ method of _se.py_.
 
 ## load_params.py
 
-The work of importing the parameters necessary to make PSM assignments is performed by load_params(). This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 10 mDa, the command line would contain "-f 10".
+The work of importing the parameters necessary to make PSM assignments is performed by _load_params()_. This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 10 mDa, the command line would contain "-f 10".
 
 A list of the command line flags is given here:
 
@@ -56,6 +56,31 @@ The -d flag value is the path name of a method file that contains a set of user-
 The values in the method file are replaced by values specified on the command line, with the exception of the -S and -K flags. In those two cases, the value on the command line is added to the values in the method file. "spectra file" and "kernel file" values are comma-separated lists of either relative or absolute path names: commas are not permitted in the path names themselves.
 
 ## load_spectra.py
+
+The methods in this file are called using _load_spectra()_. The name of a spectrum file is passed to the method and the appropriate file loader is called based on the file name's extension according to the following list:
+<table>
+<tr>
+<td><b>extension</b></td><td><b>method</b></td>
+</tr>
+<tr>
+<td>
+.mgf
+</td><td>
+load_mgf()
+</td>
+</tr><tr>
+<td>.jsms
+</td><td>
+load_jsms()
+</td>
+</tr><tr>
+<td>.mzml
+</td><td>
+load_mzml()
+</td>
+</tr></table>
+
+Spectra are processed one at a time from the file using the _clean_one()_ method.
 
 ## load_kernel.py
 
