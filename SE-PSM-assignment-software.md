@@ -126,7 +126,7 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 `"ys": [174112, 245149,  ... , 887446, 1002473]` # neutral mass of y ions<br />
 `}`<br />
 
-Once a line from the kernel file has been read, the peptide sequence is analyzed to determine all of the possible parent masses that can be generated from the modified versions of the peptide, based on the modifications specified by the "mod v" (variable) and "mod p" (fixed) parameters. A list of spectra within the parent mass tolerance matching each of those possibilities is constructed and each combination of modifications and spectra are checked and the number of fragment ions that match the calculated peptide ions is calculated. If the match is above a threshold (&gte 5), the match is recorded as a potential PSM to be used by _perform_ids()_, which determines the final PSM assignments.
+Once a line from the kernel file has been read, the peptide sequence is analyzed to determine all of the possible parent masses that can be generated from the modified versions of the peptide, based on the modifications specified by the "mod v" (variable) and "mod p" (fixed) parameters. A list of spectra within the parent mass tolerance matching each of those possibilities is constructed and each combination of modifications and spectra are checked and the number of fragment masses that match the calculated peptide fragments mass is determined. If the match is above a threshold (&gte; 5), the match is recorded as a potential PSM to be used by _perform_ids()_, which determines the final PSM assignments.
 
 ## perform_ids.py
 
