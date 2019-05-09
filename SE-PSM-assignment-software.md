@@ -64,12 +64,12 @@ The methods in this file are called using _load_spectra()_. The name of a spectr
 </tr>
 <tr>
 <td>
-.mgf
+.mgf or .mgf.gz
 </td><td>
 load_mgf()
 </td>
 </tr><tr>
-<td>.jsms
+<td>.jsms or .jsms.gz
 </td><td>
 load_jsms()
 </td>
