@@ -98,8 +98,8 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 `"end": 52,` # the protein coordinate for the end of the peptide<br />
 `"seq": "SDNKESPSAR",` # the peptide's sequence<br />
 `"ns": [0, 17, 0, 0],` # number of times the peptide has been observed for z=1,2,3,4 respectively<br />
-`"bs": [87032, 202059, 316102, 444197, 573239, 660271, 757324, 844356, 915393],` # neutral mass of b ions<br />
-`"ys": [174112, 245149, 332181, 429234, 516266, 645308, 773403, 887446, 1002473]` # neutral mass of y ions<br />
+`"bs": [87032, 202059, ... , 844356, 915393],` # neutral mass of b ions<br />
+`"ys": [174112, 245149,  ... , 887446, 1002473]` # neutral mass of y ions<br />
 `}`<br />
 
 
