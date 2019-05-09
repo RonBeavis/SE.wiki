@@ -15,6 +15,13 @@ To run the software:
 3. edit the default json file to correspond to your folder layout; and
 4. enter `python3 se.py -d default.json -s spectra.mgf -o spectra.tsv` on a command line.
 
+# Things to keep in mind
+
+SE uses **neutral monoisotopic molecular masses rounded to the nearest millidalton** for all calculations and for specifying modifications. Therefore, the mass associated with iodoacetamide derivatization of a cysteine residue &mdash;57.021464 Da&mdash; is specified as 57021 mDa.
+
+SE uses **kernel files rather than FASTA files** to obtain peptide sequences. A kernel file has some features of an index and a spectrum library but its main purpose is to simplify the task of calculating fragment ion masses and adapting them to the modifications specified for a particular analysis. It also allows for additional information to be passed to the identification at run time about special processing that may be desirable for a particular peptide sequence.
+
+SE uses only one core of your CPU to carry out PSM assignments. This means that you can run multiple copies of SE simultaneously, so long as your computer has enough memory.
 
 # Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
