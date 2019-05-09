@@ -19,7 +19,7 @@ The work of importing the parameters necessary to make PSM assignments is perfor
 
 A list of the command line flags is given here:
 
-`-c: use C13 isotope-error testing (yes/no)<br />
+-c: use C13 isotope-error testing (yes/no)<br />
 -d: default parameter file (JSON)<br />
 -f: fragment mass tolerance in mDa (default = 20)<br />
 -F: minimum peptide frequency (default = 1)<br />
@@ -33,9 +33,9 @@ A list of the command line flags is given here:
 -p: parent mass tolerance in ppm (default = 20)<br />
 -s: spectrum file list (FILE(,FILE2,FILE3,...)<br />
 -S: additional spectrum file list (FILE(,FILE2,FILE3,...))<br />
--v: variable modifications list (MASS1@X,MASS2@Y ...)<br />`
+-v: variable modifications list (MASS1@X,MASS2@Y ...)<br />
 
-The -d flag value is the path name of a method file that contains a set of user-defined default values that can be set up to cover types of searches commonly performed. The file is in JSON format. The following example illustrates the structure of these files:
+The -d flag value is the path name of a method file that contains a set of user-defined default values that can be set up to cover types of searches commonly performed. The file is in JSON format, using a set of predefined keys to identify the associated values. The following example illustrates the structure of these files:
 
 `{`<br />
 `"spectra file": "../spectra/human_silac.mgf",`<br />
@@ -43,9 +43,11 @@ The -d flag value is the path name of a method file that contains a set of user-
 `"output file": "../results/human.tsv",`<br />
 `"fragment mass tolerance": 20,`<br />
 `"parent mass tolerance": 20,`<br />
-`"mods p":{"C":[57021,57021],"U":[57021,57021],"K":[0,8014],"R":[0,10008]},`<br />
-`"mods v":{"M":[15995]},`<br />
-`"mods o":{"nt-ammonia":true,"nt-water":true},`<br />
+`"mods p": {"C":[57021,57021],"U":[57021,57021],"K":[0,8014],"R":[0,10008]},`<br />
+`"mods v": {"M":[15995]},`<br />
+`"mods o": {"nt-ammonia":true,"nt-water":true},`<br />
+`"minimum peptide frequency": 100,`<br />
+`"minimum identified intensity" : 20,`<br />
 `"c13": true,`<br />
 `"ptm depth": 2,`<br />
 `"output valid only": true`<br />
