@@ -19,7 +19,7 @@ The work of importing the parameters necessary to make PSM assignments is perfor
 
 A list of the command line flags is given here:
 
--c: use C13 isotope-error testing (yes/no)<br />
+`-c: use C13 isotope-error testing (yes/no)<br />
 -d: default parameter file (JSON)<br />
 -f: fragment mass tolerance in mDa (default = 20)<br />
 -F: minimum peptide frequency (default = 1)<br />
@@ -33,7 +33,7 @@ A list of the command line flags is given here:
 -p: parent mass tolerance in ppm (default = 20)<br />
 -s: spectrum file list (FILE(,FILE2,FILE3,...)<br />
 -S: additional spectrum file list (FILE(,FILE2,FILE3,...))<br />
--v: variable modifications list (MASS1@X,MASS2@Y ...)<br />
+-v: variable modifications list (MASS1@X,MASS2@Y ...)<br />`
 
 The -d flag value is the path name of a method file that contains a set of user-defined default values that can be set up to cover types of searches commonly performed. The file is in JSON format. The following example illustrates the structure of these files:
 
