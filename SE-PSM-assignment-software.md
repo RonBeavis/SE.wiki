@@ -86,18 +86,20 @@ Spectra are processed one at a time from the file using the _clean_one()_ method
 
 The methods in this file are called by _load_kernel()_. The path to a kernel file is passed to this method and the peptide information stored in the kernel file is loaded, one peptide at a time.
 
+The information for each peptide is encoded in JSON-lines format (one JSON object per line). A single line from a kernel file is shown below, with line breaks added to make it easier to read here. All lines contain the same information:
+
 `{`<br />
-`"lv": 0,`<br />
-`"pm": 1089505,`<br />
-`"lb": "YBR024W",`<br />
-`"pre": "R",`<br />
-`"post": "Q",`<br />
-`"beg": 43,`<br />
-`"end": 52,`<br />
-`"seq": "SDNKESPSAR",`<br />
-`"ns": [0, 17, 0, 0],`<br />
-`"bs": [87032, 202059, 316102, 444197, 573239, 660271, 757324, 844356, 915393],`<br />
-`"ys": [174112, 245149, 332181, 429234, 516266, 645308, 773403, 887446, 1002473]`<br />
+`"lv": 0,` # indicates that a line is peptide information<br />
+`"pm": 1089505,` # neutral mass of the peptide<br />
+`"lb": "YBR024W",` # the protein accession number<br />
+`"pre": "R",` # residue preceding the peptide<br />
+`"post": "Q",` # residue following the peptide<br />
+`"beg": 43,` # the protein coordinate for the start of the peptide<br />
+`"end": 52,` # the protein coordinate for the end of the peptide<br />
+`"seq": "SDNKESPSAR",` # the peptide's sequence<br />
+`"ns": [0, 17, 0, 0],` # number of times the peptide has been observed for z=1,2,3,4 respectively<br />
+`"bs": [87032, 202059, 316102, 444197, 573239, 660271, 757324, 844356, 915393],` # neutral mass of b ions<br />
+`"ys": [174112, 245149, 332181, 429234, 516266, 645308, 773403, 887446, 1002473]` # neutral mass of y ions<br />
 `}`<br />
 
 
