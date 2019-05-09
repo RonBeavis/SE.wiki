@@ -38,7 +38,7 @@ The sequencing of these steps and passing information from one step to the next 
 
 ## load_params.py
 
-The work of importing the parameters necessary to make PSM assignments is performed by _load_params()_. This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 10 mDa, the command line would contain "-f 10".
+The work of importing the parameters necessary to make PSM assignments is performed by _load_params()_. This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 10 mDa, the command line would contain `-f 10`.
 
 A list of the command line flags is given here:
 
@@ -126,7 +126,7 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 `"ys": [174112, 245149,  ... , 887446, 1002473]` # neutral mass of y ions<br />
 `}`<br />
 
-Once a line from the kernel file has been read, the peptide sequence is analyzed to determine all of the possible parent masses that can be generated from the modified versions of the peptide, based on the modifications specified by the "mod v" (variable) and "mod p" (fixed) parameters. A list of spectra within the parent mass tolerance matching each of those possibilities is constructed and each combination of modifications and spectra are checked and the number of fragment masses that match the calculated peptide fragments mass is determined. If the match is above a threshold (&gte; 5), the match is recorded as a potential PSM to be used by _perform_ids()_, which determines the final PSM assignments.
+Once a line from the kernel file has been read, the peptide sequence is analyzed to determine all of the possible parent masses that can be generated from the modified versions of the peptide, based on the modifications specified by the "mod v" (variable) and "mod p" (fixed) parameters. A list of spectra within the parent mass tolerance matching each of those possibilities is constructed and each combination of modifications and spectra are checked and the number of fragment masses that match the calculated peptide fragments mass is determined. If the match is above a threshold (&ge; 5), the match is recorded as a potential PSM to be used by _perform_ids()_, which determines the final PSM assignments.
 
 ## perform_ids.py
 
