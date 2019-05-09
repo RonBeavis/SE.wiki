@@ -105,4 +105,34 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 
 ## perform_ids.py
 
+The final work of PSM assignment is carried out using _perform_ids(). A list of spectra and the kernels associated with each spectrum is passed to the method. The spectra are processed one at a time, with all of the kernels associated with the spectra scored. The kernels with the best score for a spectrum (including the number of fragment ions matched and the fraction of the ion intensity matched) are reported as a list of PSMs.
+
 ## display_ids.py
+
+An output file is created by a call to _tsv_file()_. The list of PSMs created by _perform_ids()_ is processed one at a time, creating a tab-separated value file using these headings:
+
+`PSM` # a reference number for the PSM<br />
+`spectrum` # a reference number for the spectrum<br />
+`scan` # the spectrum scan number (if available)<br />
+`rt` # the spectrum retention time in seconds (if available)<br />
+`m/z` # parent ion m/z value for the spectrum<br />
+`z` # parent ion charge for the spectrum<br />
+`protein` # accession number for the protein<br />
+`start` # protein coordinate for the peptide's first residue<br />
+`end` # protein coordinate for the peptide's last residue<br />
+`pre` # residue preceding the peptide (protein N-terminus = '[')<br />
+`sequence` # peptide sequence<br />
+`post` # residue following the peptide (protein C-terminus = ']')<br />
+`modifications` # modifications found, in protein coordinates<br />
+`ions` # number of ions matched<br />
+`score` # modified Fisher exact p value for the PSM<br />
+`signal` # percent of ion intensity matched<br />
+`dM` # spectrum parent mass - peptide mass<br />
+`ppm` # spectrum parent mass - peptide mass in ppm<br />
+`n` # number of times the peptide has been observed<br />
+`sav` # specified SAV, if present (obtained from kernel)<br />
+`rs` # SAV identified, if present (obtained from kernel)<br />
+`maf` # SAV minor allele frequency, if present (obtained from kernel)<br />
+
+
+
