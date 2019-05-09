@@ -13,7 +13,7 @@ To run the software:
 1. place the files in the main folder of the project into a folder on your computer
 2. place the appropriate kernel files into a folder on your computer;
 3. edit the default json file to correspond to your folder layout; and
-4. enter "python3 se.py -d default.json -s spectra.mgf -o spectra.tsv" on a command line.
+4. enter `python3 se.py -d default.json -s spectra.mgf -o spectra.tsv` on a command line.
 
 
 # Code organization
