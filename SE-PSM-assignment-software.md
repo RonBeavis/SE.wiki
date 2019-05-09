@@ -37,16 +37,16 @@ A list of the command line flags is given here:
 
 The -d flag value is the path name of a method file that contains a set of user-defined default values that can be set up to cover types of searches commonly performed. The file is in JSON format. The following example illustrates the structure of these files:
 
-{<br />
-"spectra file": "../spectra/human_silac.mgf",<br />
-"kernel file": "../kernels/human_crap.KR.kernel,../kernels/UP000005640_9606.KR.kernel", <br />
-"output file": "../results/human.tsv",<br />
-"fragment mass tolerance": 20,<br />
-"parent mass tolerance": 20,<br />
-"mods p":{"C":[57021,57021],"U":[57021,57021],"K":[0,8014],"R":[0,10008]},<br />
-"mods v":{"M":[15995]},<br />
-"mods o":{"nt-ammonia":true,"nt-water":true},<br />
-"c13": true,<br />
-"ptm depth": 2,<br />
-"output valid only": true<br />
-}<br />
+`{<br />`
+`"spectra file": "../spectra/human_silac.mgf",<br />`
+`"kernel file": "../kernels/human_crap.KR.kernel,../kernels/UP000005640_9606.KR.kernel", <br />`
+`"output file": "../results/human.tsv",<br />`
+`"fragment mass tolerance": 20,<br />`
+`"parent mass tolerance": 20,<br />`
+`"mods p":{"C":[57021,57021],"U":[57021,57021],"K":[0,8014],"R":[0,10008]},<br />`
+`"mods v":{"M":[15995]},<br />`
+`"mods o":{"nt-ammonia":true,"nt-water":true},<br />`
+`"c13": true,<br />`
+`"ptm depth": 2,<br />`
+`"output valid only": true<br />`
+`}<br />`
