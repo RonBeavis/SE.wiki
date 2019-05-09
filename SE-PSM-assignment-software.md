@@ -84,6 +84,23 @@ Spectra are processed one at a time from the file using the _clean_one()_ method
 
 ## load_kernel.py
 
+The methods in this file are called by _load_kernel()_. The path to a kernel file is passed to this method and the peptide information stored in the kernel file is loaded, one peptide at a time.
+
+`{`<br />
+`"lv": 0,`<br />
+`"pm": 1089505,`<br />
+`"lb": "YBR024W",`<br />
+`"pre": "R",`<br />
+`"post": "Q",`<br />
+`"beg": 43,`<br />
+`"end": 52,`<br />
+`"seq": "SDNKESPSAR",`<br />
+`"ns": [0, 17, 0, 0],`<br />
+`"bs": [87032, 202059, 316102, 444197, 573239, 660271, 757324, 844356, 915393],`<br />
+`"ys": [174112, 245149, 332181, 429234, 516266, 645308, 773403, 887446, 1002473]`<br />
+`}`<br />
+
+
 ## perform_ids.py
 
 ## display_ids.py
