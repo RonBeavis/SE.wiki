@@ -8,6 +8,13 @@ The following packages must be installed in Python 3:
 2. scipy; and
 3. cython (if you wish to used the faster, Cython version of the software).
 
+To run the software:
+
+1. place the files in the main folder of the project into a folder on your computer
+2. place the appropriate kernel files into a folder on your computer;
+3. edit the default json file to correspond to your folder layout; and
+4. enter "python3 se.py -d default.json -s spectra.mgf -o spectra.tsv" on a command line.
+
 
 # Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
