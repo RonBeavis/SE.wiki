@@ -10,10 +10,12 @@ The following packages must be installed in Python 3:
 
 To run the software:
 
-1. place the files in the main folder of the project into a folder on your computer
-2. place the appropriate kernel files into a folder on your computer;
-3. edit the default json file to correspond to your folder layout; and
-4. enter `python3 se.py -d default.json -s spectra.mgf -o spectra.tsv` on a command line.
+1. download the file <a href="http://ftp.thegpm.org/projects/se/install/se-install.zip">se-install.zip</a>;
+2. unzip the file into an appropriate directory;
+3. start a terminal/command window and change directories to the new _se-install_ directory; and
+4. enter `>python3 se.py -d json/default.json -s spectra/spectra.mgf -o results/spectra.tsv`.
+
+This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory.
 
 # Things to keep in mind
 
