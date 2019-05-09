@@ -54,3 +54,11 @@ The -d flag value is the path name of a method file that contains a set of user-
 `}`<br />
 
 The values in the method file are replaced by values specified on the command line, with the exception of the -S and -K flags. In those two cases, the value on the command line is added to the values in the method file. "spectra file" and "kernel file" values are comma-separated lists of either relative or absolute path names: commas are not permitted in the path names themselves.
+
+## load_spectra.py
+
+## load_kernel.py
+
+## perform_ids.py
+
+## display_ids.py
