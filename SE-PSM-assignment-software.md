@@ -1,7 +1,8 @@
-#Introduction
+# Introduction
 
-SE is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes. 
+SE is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
 
+# Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
 
 1. import the parameters for the search (_load_params.py_);
@@ -12,7 +13,7 @@ The project was designed to execute the identification process in discrete steps
 
 The sequencing of these steps and passing information from one step to the next is done in the main() method of _se.py_.
 
-# load_params.py
+## load_params.py
 
 The work of importing the parameters necessary to make PSM assignments is performed by load_params(). This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 400 mDa, the command line would contain "-f 400".
 
