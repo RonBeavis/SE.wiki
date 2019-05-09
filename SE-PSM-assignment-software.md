@@ -2,6 +2,13 @@
 
 SE is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
 
+The following packages must be installed in Python 3:
+
+1. ujson;
+2. scipy; and
+3. cython (if you wish to used the faster, Cython version of the software).
+
+
 # Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
 
@@ -106,6 +113,8 @@ The information for each peptide is encoded in JSON-lines format (one JSON objec
 ## perform_ids.py
 
 The final work of PSM assignment is carried out using _perform_ids(). A list of spectra and the kernels associated with each spectrum is passed to the method. The spectra are processed one at a time, with all of the kernels associated with the spectra scored. The kernels with the best score for a spectrum (including the number of fragment ions matched and the fraction of the ion intensity matched) are reported as a list of PSMs.
+
+Identification scoring is based on the results returned by _score_id()_. At the moment, the number of ions and the summed intensity matched by a kernel entry are calculated by this method.
 
 ## display_ids.py
 
