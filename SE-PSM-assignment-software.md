@@ -101,11 +101,11 @@ The methods in this file are called using _load_spectra()_. The name of a spectr
 </td>
 </tr></table>
 
-Spectra are processed one at a time from the file using the _clean_one()_ method.
+Spectra are processed one at a time from the file using the _clean_one()_ method. MGF and JSMS files compressed with gzip can be read without decompression (but not mzML files).
 
 ## load_kernel.py
 
-The methods in this file are called by _load_kernel()_. The path to a kernel file is passed to this method and the peptide information stored in the kernel file is loaded, one peptide at a time.
+The methods in this file are called by _load_kernel()_. The path to a kernel file is passed to this method and the peptide information stored in the kernel file is loaded, one peptide at a time. Kernel files compressed with gzip can be read without decompression, but reading them is somewhat slower.
 
 The information for each peptide is encoded in JSON-lines format (one JSON object per line). A single line from a kernel file is shown below, with line breaks added to make it easier to read here. All lines contain the same information:
 
@@ -157,5 +157,5 @@ An output file is created by a call to _tsv_file()_. The list of PSMs created by
 `rs` # SAV identified, if present (obtained from kernel)<br />
 `maf` # SAV minor allele frequency, if present (obtained from kernel)<br />
 
-
+In addition to the output file, a summary file of search parameters, timings and general information about the PSM assignments is generated and stored in a file with the extension ".summary" appended to the output file path.
 
