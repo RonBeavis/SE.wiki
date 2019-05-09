@@ -19,19 +19,19 @@ The work of importing the parameters necessary to make PSM assignments is perfor
 
 A list of the command line flags is given here:
 
--c: use C13 isotope-error testing (yes/no)
--d: default parameter file (JSON)
--f: fragment mass tolerance in mDa (default = 20)
--F: minimum peptide frequency (default = 1)
--h: show the help page (overrides all other commands)
--i: minimum % intensity (default = 20)
--k: proteome kernel file list (FILE(,FILE2,FILE3,...))
--K: additional kernel file list (FILE(,FILE2,FILE3,...))
--l: list names and associated masses in mDa (isos|aas|mods)
--m: fixed modifications list (MASS1@X,MASS2@Y ...)
--o: output file name 
--p: parent mass tolerance in ppm (default = 20)
--s: spectrum file list (FILE(,FILE2,FILE3,...)
--S: additional spectrum file list (FILE(,FILE2,FILE3,...))
--v: variable modifications list (MASS1@X,MASS2@Y ...)
+-c: use C13 isotope-error testing (yes/no)<br />
+-d: default parameter file (JSON)<br />
+-f: fragment mass tolerance in mDa (default = 20)<br />
+-F: minimum peptide frequency (default = 1)<br />
+-h: show the help page (overrides all other commands)<br />
+-i: minimum % intensity (default = 20)<br />
+-k: proteome kernel file list (FILE(,FILE2,FILE3,...))<br />
+-K: additional kernel file list (FILE(,FILE2,FILE3,...))<br />
+-l: list names and associated masses in mDa (isos|aas|mods)<br />
+-m: fixed modifications list (MASS1@X,MASS2@Y ...)<br />
+-o: output file name <br />
+-p: parent mass tolerance in ppm (default = 20)<br />
+-s: spectrum file list (FILE(,FILE2,FILE3,...)<br />
+-S: additional spectrum file list (FILE(,FILE2,FILE3,...))<br />
+-v: variable modifications list (MASS1@X,MASS2@Y ...)<br />
 
