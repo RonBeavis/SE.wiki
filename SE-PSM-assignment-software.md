@@ -1,3 +1,5 @@
+#Introduction
+
 SE is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes. 
 
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
@@ -9,3 +11,26 @@ The project was designed to execute the identification process in discrete steps
 5. output the results and perform statistical filtering (_display_ids.py_).
 
 The sequencing of these steps and passing information from one step to the next is done in the main() method of _se.py_.
+
+# load_params.py
+
+The work of importing the parameters necessary to make PSM assignments is performed by load_params(). This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 400 mDa, the command line would contain "-f 400".
+
+A list of the command line flags is given here:
+
+-c: use C13 isotope-error testing (yes/no)
+-d: default parameter file (JSON)
+-f: fragment mass tolerance in mDa (default = 20)
+-F: minimum peptide frequency (1)
+-h: show the help page (overrides all other commands)
+-i: minimum % intensity (default = 20)
+-k: proteome kernel file list (FILE(,FILE2,FILE3,...))
+-K: additional kernel file list (FILE(,FILE2,FILE3,...))
+-l: list names and associated masses in mDa (isos|aas|mods)
+-m: fixed modifications list (MASS1@X,MASS2@Y ...)
+-o: output file name 
+-p: parent mass tolerance in ppm (20)
+-s: spectrum file list (FILE(,FILE2,FILE3,...)
+-S: additional spectrum file list (FILE(,FILE2,FILE3,...))
+-v: variable modifications list (MASS1@X,MASS2@Y ...)
+
