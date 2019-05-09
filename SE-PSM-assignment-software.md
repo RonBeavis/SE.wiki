@@ -15,14 +15,14 @@ The sequencing of these steps and passing information from one step to the next 
 
 ## load_params.py
 
-The work of importing the parameters necessary to make PSM assignments is performed by load_params(). This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 400 mDa, the command line would contain "-f 400".
+The work of importing the parameters necessary to make PSM assignments is performed by load_params(). This method interprets values entered on the command line. All command line values use a flag identifying the type of value to be entered. The flag is two characters long with the first character a hyphen. The value is then entered, with a space between the value and the flag. For example, the enter a fragment ion mass tolerance window of 10 mDa, the command line would contain "-f 10".
 
 A list of the command line flags is given here:
 
 -c: use C13 isotope-error testing (yes/no)
 -d: default parameter file (JSON)
 -f: fragment mass tolerance in mDa (default = 20)
--F: minimum peptide frequency (1)
+-F: minimum peptide frequency (default = 1)
 -h: show the help page (overrides all other commands)
 -i: minimum % intensity (default = 20)
 -k: proteome kernel file list (FILE(,FILE2,FILE3,...))
@@ -30,7 +30,7 @@ A list of the command line flags is given here:
 -l: list names and associated masses in mDa (isos|aas|mods)
 -m: fixed modifications list (MASS1@X,MASS2@Y ...)
 -o: output file name 
--p: parent mass tolerance in ppm (20)
+-p: parent mass tolerance in ppm (default = 20)
 -s: spectrum file list (FILE(,FILE2,FILE3,...)
 -S: additional spectrum file list (FILE(,FILE2,FILE3,...))
 -v: variable modifications list (MASS1@X,MASS2@Y ...)
