@@ -54,6 +54,10 @@ A peptide does not have a single mass: instead there is an envelope of masses ca
 
 To compensate for this effect, the following command allows SE to check for the A0 and A1 peaks, without having to relax the parent ion mass tolerance:
 
-`
+`"c13": true,`
+
+It is recommended that this setting be `true` in most general use. Unless unusual care has been taken when performing the experiment, this type of error can affect a significant fraction of MS/MS parent ion assignments.
+
+
 ### Sequence motif-based modifications
 
