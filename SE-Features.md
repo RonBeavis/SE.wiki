@@ -61,3 +61,8 @@ It is recommended that this setting be `true` in most general use. Unless unusua
 
 ### Sequence motif-based modifications
 
+Many protein post-translational modifications have been observed to occur when a particular pattern of amino acids occurs in a sequence. This type of pattern is frequently referred to as a sequence motif. For example, N-glycosylation only occurs at asparagine (N) residues that conform to the motif
+
+.*N[^P][ST].* (in words: N, followed by any residue other than P, followed by S or T).
+
+The file _load_kernal.py_ contains a method to test peptide sequences and adjust the modifications tested based on the presence of particular motifs, _check_motifs()_. The initial version of this method tests for two motifs: "G.PG" and "NG". If two "G.PG" motifs are present in a peptide, the variable modification 15995@P is added to the list for that peptide, to detect the presence of hydroxyproline. If the "NG" motif is found, the peptide is checked for asparagine deamidation (984@N). If either of these modification is present in the user defined variable modification list, the motif testing is ignored.
