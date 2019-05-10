@@ -28,6 +28,8 @@ SE uses **kernel files rather than FASTA files** to obtain peptide sequences. A 
 
 SE uses **only one core of your CPU** to carry out PSM assignments. This means that you can run multiple copies of SE simultaneously, so long as your computer has enough memory.
 
+SE was **designed for use with data obtained from instruments that can measure parent and fragment ion masses with high accuracy**. It can be used to analyze data from other types of instruments, but the design and testing aimed at producing the best results for high accuracy measurements. Use with inherently low accuracy instruments (_e.g._ LTQ) is not recommended.
+
 # Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
 
