@@ -83,3 +83,5 @@ Using a parent ion mass accuracy that is much larger than the actual distributio
 
 SE makes it easy to compensate for this effect by automatically finding the best range of mass accuracy in a result set. This windowing is performed in _display_ids.py_ using the _find_limits()_ method. The mass accuracy window determined by this algorithm is used to limit the results recorded in the output file. This limiting process applies the same accuracy window to parents determined from either A0 or A1 peaks.
 
+![Parent ion windowing example](https://github.com/RonBeavis/SE/blob/master/img/windowing.png)
+Figure 1. Parent ion mass accuracy distribution for &plusmn; 20 pm and the window selected by the algorithm (in yellow).
