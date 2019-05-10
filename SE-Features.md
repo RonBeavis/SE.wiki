@@ -13,3 +13,9 @@ The first set of fixed modifications applied is _57021_ at C and U residues and 
 `-p 57021@C,57021@U,0@K,0@R,57021@C,57021@U,8014@K,10008@R`
 
 Any number of fixed modification sets can be applied. Be sure to balance the modifications between different rounds: if you are specifying a modification on residue X in one set, it must be specified in all sets. A value of _0_ is a placeholder: it is interpreted as an unmodified residue.
+
+Another common application of this style of searching is to assess the extent of labeling. For example, a set of fixed modifications to check the extent of labeling for TMT6 would be:
+
+`"mods p": {"C":[57021,57021],"U":[57021,57021],"K":[229163,229163],"[":[229163,0]},`
+
+With these instructions, first K and peptide N-terminal ([) residues will be checked with the fixed modification _229163_ and then it will be checked with only the K residue modified. This type of testing is much faster than using variable modifications to do the job.
