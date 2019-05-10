@@ -82,3 +82,4 @@ When a user sets the parent ion mass tolerance for a search (_e.g._ &plusmn; 20 
 Using a parent ion mass accuracy that is much larger than the actual distribution can artificially inflate the number of false positive assignments in a result set, because the number of false positives per ppm is approximately the same across a limited tolerance range. Therefore, a result set created using &plusmn; 20 ppm will have twice as many false positives as a result set created using &plusmn; 10 ppm.
 
 SE makes it easy to compensate for this effect by automatically finding the best range of mass accuracy in a result set. This windowing is performed in _display_ids.py_ using the _find_limits()_ method. The mass accuracy window determined by this algorithm is used to limit the results recorded in the output file. This limiting process applies the same accuracy window to parents determined from either A0 or A1 peaks.
+
