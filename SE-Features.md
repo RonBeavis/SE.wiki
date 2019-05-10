@@ -74,3 +74,11 @@ Peptides are not detected uniformly in proteomics studies: some peptides are fou
 `"minimum peptide frequency": 1000,` (or from the command line `-F 1000`)
 
 to set the minimum frequency of observation you want to allow in a particular search, in this case the peptide should have been identified at least 1000 &times;. This may seem like a large number, but there at &gt; 8 billion PSMs in GPMDB, making even 1000 &times; really not very stringent. When performing proteomics data analysis, always remember that the things you are most likely to observe are the things that have been most frequently observed by other investigators.
+
+### Parent ion mass windowing
+
+When a user sets the parent ion mass tolerance for a search (_e.g._ &plusmn; 20 ppm), they are using their experience and intuition to limit the search to a range of parent ion mass accuracies very likely to encompass all of the measurements. In practice, modern high resolution instruments can measure the parent ion mass to an accuracy much better than &plusmn; 20 ppm, but a combination of systematic errors can move the parent ion mass accuracy distribution away from being centered at 0 ppm in any particular experiment.
+
+Using a parent ion mass accuracy that is much larger than the actual distribution can artificially inflate the number of false positive assignments in a result set, because the number of false positives per ppm is approximately the same across a limited tolerance range. Therefore, a result set created using &plusmn; 20 ppm will have twice as many false positives as a result set created using &plusmn; 10 ppm.
+
+SE makes it easy to compensate for this effect by automatically finding the best range of mass accuracy in a result set. This windowing is performed in _display_ids.py_ using the _find_limits()_ method. The mass accuracy window determined by this algorithm is used to limit the results recorded in the output file. This limiting process applies the same accuracy window to parents determined from either A0 or A1 peaks.
