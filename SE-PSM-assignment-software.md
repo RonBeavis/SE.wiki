@@ -16,7 +16,7 @@ To run the software:
 
 This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory. The `>` symbol isn't typed by the user: it a conventional stand in for the end of a terminal prompt.
 
-The example file (spectra.mgf) contains 58,587 Q Exactive MS/MS spectra obtained from the tryptic digest of a _Saccharomyces cerevisiae_ sample
+The example file (spectra.mgf) contains 58,587 Q Exactive MS/MS spectra obtained from the tryptic digest of a _Saccharomyces cerevisiae_ sample. You can examine the "spectra.tsv.summary" file for the details of the search parameters used and a short summary of the results. "spectra.tsv" can be opened with any spreadsheet software to examine the PSM assignment results format (described below).
 
 <u>Note</u>: the format of invoking Python from the command line can vary between different installations. `>python3` is common in Linux systems, although a version-specific invocation such as `>python35` or `>python3.6` may be used. Windows installations will usually only have one version of Python present and by default use `>python`.
 
