@@ -26,7 +26,7 @@ When proteins are assembled by a ribosome, the first few residues may be removed
 
 1. if a peptide's N-terminal protein coordinate is &le; 3; and
 2. the peptide's N-terminal residue is not one of L, I, F, W, Q, Y, H, K, or R; then
-3. the peptide is checked with an without an N-terminal acetylation.
+3. the peptide is checked with and without an N-terminal acetylation.
 
 ### Peptide ammonia-loss at Q and carbamidomethyl-modified C residues
 
