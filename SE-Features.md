@@ -48,5 +48,12 @@ The user can test for the extent of this reaction using the following setting:
 
 When `true`, the peptide will be checked with and without water loss. Setting this parameter to `false` will turn off this test.
 
+### Monoisotopic peak identification errors
+
+A peptide does not have a single mass: instead there is an envelope of masses caused by the presence of naturally-occurring isotopes in the sequence. Because of the chemical composition of peptides, the largest contributor to this envelope is the presence of <sup>13</sup>C in the molecule (1.1% of C atoms are <sup>13</sup>C). The additional peaks in the mass spectrum of a peptide (each about 1 Da apart) are conventionally labeled by the number of <sup>13</sup>C atoms in a peak, with A0 (all <sup>12</sup>C), A1 (1 <sup>13</sup>C), A2 (2 <sup>13</sup>C), etc. Raw data peak finding software tries to find and report the A0 peak, but occasionally an error is made and the A1 peak is reported. 
+
+To compensate for this effect, the following command allows SE to check for the A0 and A1 peaks, without having to relax the parent ion mass tolerance:
+
+`
 ### Sequence motif-based modifications
 
