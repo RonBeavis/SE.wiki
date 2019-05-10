@@ -18,7 +18,7 @@ Another common application of this style of searching is to assess the extent of
 
 `"mods p": {"C":[57021,57021],"U":[57021,57021],"K":[229163,229163],"[":[229163,0]},`
 
-With these instructions, first K and peptide N-terminal ([) residues will be checked with the fixed modification _229163_ and then it will be checked with only the K residue modified. This type of testing is much faster than using variable modifications to do the job.
+With these instructions, first K and peptide N-terminal ( [ ) residues will be checked with the fixed modification _229163_ and then it will be checked with only the K residue modified. This type of testing is much faster than using variable modifications to do the job.
 
 ### Protein N-terminal acetylation
 
