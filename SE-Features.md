@@ -66,3 +66,11 @@ Many protein post-translational modifications have been observed to occur when a
 .*N[^P][ST].* (in words: N, followed by any residue other than P, followed by S or T).
 
 The file _load_kernal.py_ contains a method to test peptide sequences and adjust the modifications tested based on the presence of particular motifs, _check_motifs()_. The initial version of this method tests for two motifs: "G.PG" and "NG". If two "G.PG" motifs are present in a peptide, the variable modification 15995@P is added to the list for that peptide, to detect the presence of hydroxyproline. If the "NG" motif is found, the peptide is checked for asparagine deamidation (984@N). If either of these modifications is present in the user defined variable modification list, the motif testing is ignored.
+
+### Frequency-based survey screening
+
+Peptides are not detected uniformly in proteomics studies: some peptides are found much more often than others in the same protein sequence. The reason why this happens depends on many factors, but from a practical point of view it can be helpful to quickly screen a data set for the peptides known to be the most abundant. When each kernel peptide sequence is read, the number of times it has been identified in GPMDB is loaded at the same time. If desired, you can use this parameter
+
+`"minimum peptide frequency": 1000,` (or from the command line `-F 1000`)
+
+to set the minimum frequency of observation you want to allow in a particular search, in this case the peptide should have been identified at least 1000 &times;. This may seem like a large number, but there at &gt; 8 billion PSMs in GPMDB, making even 1000 &times; really not very stringent. When performing proteomics data analysis, always remember that the things you are most likely to observe are the things that have been most frequently observed by other investigators.
