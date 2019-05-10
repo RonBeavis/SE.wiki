@@ -19,3 +19,34 @@ Another common application of this style of searching is to assess the extent of
 `"mods p": {"C":[57021,57021],"U":[57021,57021],"K":[229163,229163],"[":[229163,0]},`
 
 With these instructions, first K and peptide N-terminal ([) residues will be checked with the fixed modification _229163_ and then it will be checked with only the K residue modified. This type of testing is much faster than using variable modifications to do the job.
+
+### Protein N-terminal acetylation
+
+When proteins are assembled by a ribosome, the first few residues may be removed almost immediately and an acetyl group added to the N-terminal amino group. Even when the sequence is left intact, an acetyl residue may added to the N-terminal methionine residue. SE checks for this type of modification using the following algorithm:
+
+1. if a peptide's N-terminal protein coordinate is &le; 3; and
+2. the peptide's N-terminal residue is not one of L, I, F, W, Q, Y, H, K, or R; then
+3. the peptide is checked with an without an N-terminal acetylation.
+
+### Peptide ammonia-loss at Q and carbamidomethyl-modified C residues
+
+When proteins have been cleaved into peptides, if the peptide's N-terminal residue is a glutamine, the residue will cyclize into pyroglutamic acid by a first-order rate reaction. If the N-terminal residue is cysteine that has been derivatized using iodoacetamide, it will undergo a similar reaction.
+
+The user can test for the extent of these reactions using the following setting:
+
+`"mods o": {"nt-ammonia":true},`
+
+When `true`, the peptide will be checked with and without ammonia loss. Setting this parameter to `false` will turn off this test
+
+### Peptide water-loss at E
+
+When proteins have been cleaved into peptides, if the peptide's N-terminal residue is a glutamic acid, the residue may cyclize into pyroglutamic acid in the ion source prior to measurement.
+
+The user can test for the extent of this reaction using the following setting:
+
+`"mods o": {"nt-water":true},`
+
+When `true`, the peptide will be checked with and without water loss. Setting this parameter to `false` will turn off this test.
+
+### Sequence motif-based modifications
+
