@@ -14,9 +14,9 @@ To run the software:
 3. start a terminal/command window and change directories to the new _se-install_ directory; and
 4. enter `>python3 se.py -d json/default.json -s spectra/spectra.mgf -o results/spectra.tsv`.
 
-This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory.
+This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory. The `>` symbol isn't typed by the user: it a conventional stand in for the end of a terminal prompt.
 
-<u>Note</u>: the format of invoking Python from the command line can vary between different installations. `python3` is common in Linux systems, although a version-specific invocation such as `>python35` or `>python3.6` may be used. Windows installations will usually only have one version of Python present and by default use `>python`.
+<u>Note</u>: the format of invoking Python from the command line can vary between different installations. `>python3` is common in Linux systems, although a version-specific invocation such as `>python35` or `>python3.6` may be used. Windows installations will usually only have one version of Python present and by default use `>python`.
 
 # Things to keep in mind
 
