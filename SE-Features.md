@@ -73,7 +73,7 @@ Peptides are not detected uniformly in proteomics studies: some peptides are fou
 
 `"minimum peptide frequency": 1000,` (or from the command line `-F 1000`)
 
-to set the minimum frequency of observation you want to allow in a particular search, in this case the peptide should have been identified at least 1000 &times;. This may seem like a large number, but there at &gt; 8 billion PSMs in GPMDB, making even 1000 &times; really not very stringent. When performing proteomics data analysis, always remember that the things you are most likely to observe are the things that have been most frequently observed by other investigators.
+to set the minimum frequency of observation you want to allow in a particular search, in this case the peptide should have been identified at least 1000 &times;. This may seem like a large number, but there at &gt; 8 billion PSMs in GPMDB, making even 1000 &times; really not very stringent. When performing proteomics data analysis, always remember that the things you are most likely to detect are the things that have been most frequently observed by other investigators.
 
 ### Parent ion mass windowing
 
