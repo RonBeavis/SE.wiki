@@ -16,6 +16,8 @@ To run the software:
 
 This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory.
 
+<u>Note</u>: the format of invoking Python from the command line can vary between different installations. `python3` is common in Linux systems, although a version-specific invocation such as `>python35` or `>python3.6` may be used. Windows installations will usually only have one version of Python present and by default use `>python`.
+
 # Things to keep in mind
 
 SE uses **neutral monoisotopic molecular masses rounded to the nearest millidalton** for all calculations and for specifying modifications. Therefore, the mass associated with iodoacetamide derivatization of a cysteine residue &mdash;57.021464 Da&mdash; is specified as 57021 mDa.
