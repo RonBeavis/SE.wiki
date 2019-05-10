@@ -4,9 +4,8 @@ SE is project to try to develop a relatively simple search engine to identify pe
 
 The following packages must be installed in Python 3:
 
-1. ujson;
-2. scipy; and
-3. cython (if you wish to used the faster, Cython version of the software).
+1. ujson; and
+2. scipy.
 
 To run the software:
 
