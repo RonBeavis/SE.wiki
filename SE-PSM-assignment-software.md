@@ -9,7 +9,7 @@ The following packages must be installed in Python 3:
 
 To run the software:
 
-1. download the file <a href="http://ftp.thegpm.org/projects/se/install/se-install.zip">se-install.zip</a>;
+1. download the file [se-install.zip](http://ftp.thegpm.org/projects/se/install/se-install.zip);
 2. unzip the file into an appropriate directory;
 3. start a terminal/command window and change directories to the new _se-install_ directory; and
 4. enter `>python3 se.py -d json/default.json -s spectra/spectra.mgf -o results/spectra.tsv`.
@@ -18,7 +18,7 @@ This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _res
 
 The example file (spectra.mgf) contains 58,587 Q Exactive MS/MS spectra obtained from the tryptic digest of a _Saccharomyces cerevisiae_ sample. You can examine the "spectra.tsv.summary" file for the details of the search parameters used and a short summary of the results. "spectra.tsv" can be opened with any spreadsheet software to examine the PSM assignment results format (described below).
 
-Additional kernel files are available at <a href="http://ftp.thegpm.org/projects/se/kernels/" target="_blank">http://ftp.thegpm.org/projects/se/kernels/</a>.
+Additional kernel files are available at [http://ftp.thegpm.org/projects/se/kernels/](http://ftp.thegpm.org/projects/se/kernels/).
 
 <u>Note</u>: the format of invoking Python from the command line can vary between different installations. `>python3` is common in Linux systems, although a version-specific invocation such as `>python35` or `>python3.6` may be used. Windows installations will usually only have one version of Python present and by default use `>python`.
 
