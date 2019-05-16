@@ -9,5 +9,11 @@
 <li><a href="https://github.com/RonBeavis/SE/wiki/SE-PSM-assignment-software#perform_idspy">perform_ids.py</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/SE-PSM-assignment-software#display_idspy">display_ids.py</a></li>
 </li>
-<li><a href="https://github.com/RonBeavis/SE/wiki/SE-Features">Features</li>
+<li><a href="https://github.com/RonBeavis/SE/wiki/SE-Features">Features</a></li>
+<li><a href="https://github.com/RonBeavis/SE/wiki/Release-History">Release History</a>
+<ul>
+<li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#2019.06.01.1">2019.06.01.1</a></li>
+<li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#2019.05.01.1">2019.05.01.1</a></li>
+</ul>
+</li>
 </ol>
