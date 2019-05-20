@@ -28,6 +28,8 @@ When proteins are assembled by a ribosome, the first few residues may be removed
 2. the peptide's N-terminal residue is not one of L, I, F, W, Q, Y, H, K, or R; then
 3. the peptide is checked with and without an N-terminal acetylation.
 
+In addition to checking for this modification, this feature correctly deals with the case in which a fixed modification has been specified for peptide N-termini.
+
 ### Peptide ammonia-loss at Q and carbamidomethyl-modified C residues
 
 When proteins have been cleaved into peptides, if the peptide's N-terminal residue is a glutamine, the residue will cyclize into pyroglutamic acid by a first-order rate reaction. If the N-terminal residue is cysteine that has been derivatized using iodoacetamide, it will undergo a similar reaction.
@@ -38,6 +40,8 @@ The user can test for the extent of these reactions using the following setting:
 
 When `true`, the peptide will be checked with and without ammonia loss. Setting this parameter to `false` will turn off this test
 
+In addition to checking for this modification, this feature correctly deals with the case in which a fixed modification has been specified for peptide N-termini.
+
 ### Peptide water-loss at E
 
 When proteins have been cleaved into peptides, if the peptide's N-terminal residue is a glutamic acid, the residue may cyclize into pyroglutamic acid in the ion source prior to measurement.
@@ -47,6 +51,8 @@ The user can test for the extent of this reaction using the following setting:
 `"mods o": {"nt-water":true},`
 
 When `true`, the peptide will be checked with and without water loss. Setting this parameter to `false` will turn off this test.
+
+In addition to checking for this modification, this feature correctly deals with the case in which a fixed modification has been specified for peptide N-termini.
 
 ### Monoisotopic peak identification errors
 
@@ -86,3 +92,7 @@ SE makes it easy to compensate for this effect by automatically finding the best
 ![Parent ion windowing example](https://github.com/RonBeavis/SE/blob/master/img/windowing.png)
 
 Figure 1. Parent ion mass accuracy distribution for &plusmn; 20 pm and the window selected by the algorithm (in yellow).
+
+### Redundant peptide acceleration
+
+Even in protein sequence collections that are considered to be _non-redundant_, there will be some peptides that are repeated. This feature detects repeated peptides and tracks them without repeating their analysis, taking care to deal with positional modifications properly. Therefore, the run-time for any collection of kernels will scale as less than what would be expected based on the total number of kernels in the collection.
