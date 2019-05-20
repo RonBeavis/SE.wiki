@@ -12,6 +12,7 @@
 <li><a href="https://github.com/RonBeavis/SE/wiki/SE-Features">Features</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/Release-History">Release History</a>
 <ul>
+<li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#201906012">2019.06.01.2</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#201906011">2019.06.01.1</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#201905011">2019.05.01.1</a></li>
 </ul>
