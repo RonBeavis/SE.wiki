@@ -1,3 +1,14 @@
+## 2019.06.01.2
+
+3<sup>rd</sup> alpha release on 2019.05.20.
+
+Notes:
+<ol>
+<li>Corrected several issues with the redundant peptide acceleration feature.</li>
+<li>Improved the handling of protein N-terminal acetylation and E/Q/C peptide N-terminal cyclization.</li>
+<li>Corrected error caused by using a spectrum file with no spectra.</li>
+</ol>
+
 ## 2019.06.01.1
 
 2<sup>nd</sup> alpha release on 2019.05.16.
