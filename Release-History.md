@@ -1,3 +1,13 @@
+## 2019.06.01.3
+
+4<sup>th</sup> alpha release on 2019.06.01.
+
+Notes:
+<ol>
+<li>Altered terminal reporting to start at spectrum loading.</li>
+<li>Addition of _--help_ and _--version_ commands.</li>
+</ol>
+
 ## 2019.06.01.2
 
 3<sup>rd</sup> alpha release on 2019.05.20.
