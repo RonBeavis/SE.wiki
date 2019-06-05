@@ -9,7 +9,7 @@
 <li><a href="https://github.com/RonBeavis/SE/wiki/σε.π-PSM-assignment-software#perform_idspy">perform_ids.py</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/σε.π-PSM-assignment-software#display_idspy">display_ids.py</a></li>
 </li>
-<li><a href="https://github.com/RonBeavis/SE/wiki/SE-Features">Features</a></li>
+<li><a href="https://github.com/RonBeavis/SE/wiki/σε.π-Features">Features</a></li>
 <li><a href="https://github.com/RonBeavis/SE/wiki/Release-History">Release History</a>
 <ul>
 <li><a href="https://github.com/RonBeavis/SE/wiki/Release-History#201906013">2019.06.01.3</a></li>
