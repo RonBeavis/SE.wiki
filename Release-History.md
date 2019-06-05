@@ -1,3 +1,12 @@
+## 2019.07.01.1
+
+5<sup>th</sup> alpha release for 2019.07.01.
+
+Notes:
+<ol>
+<li>Changed project name from SE to σε.π.</li>
+</ol>
+
 ## 2019.06.01.3
 
 4<sup>th</sup> alpha release on 2019.06.01.
