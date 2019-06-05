@@ -64,6 +64,8 @@ A list of the command line flags is given here:
 `-s` # spectrum file list (FILE(,FILE2,FILE3,...)<br />
 `-S` # additional spectrum file list (FILE(,FILE2,FILE3,...))<br />
 `-v` # variable modifications list (MASS1@X,MASS2@Y ...)<br />
+`--version` # software version number<br />
+`--help` # same as `-h`<br />
 
 The -d flag value is the path name of a method file that contains a set of user-defined default values that can be set up to cover types of searches commonly performed. The file is in JSON format, using a set of predefined keys to identify the associated values. The following example illustrates the structure of these files:
 
