@@ -172,5 +172,5 @@ An output file is created by a call to _tsv_file()_. The list of PSMs created by
 
 In addition to the output file, a summary file of search parameters, timings and general information about the PSM assignments is generated and stored in a file with the extension ".summary" appended to the output file path.
 
-The information for converting modification masses to text names is contained in the file "common_mods_md.txt", which is a tab-separated list of modification masses and their associated names. The information in this file can be displayed at any time from the command line by typing `>python3 se.py -l mods`.
+The information for converting modification masses to text names is contained in the file "common_mods_md.txt", which is a tab-separated list of modification masses and their associated names. The information in this file can be displayed at any time from the command line by typing `>python3 σε.π -l mods`.
 
