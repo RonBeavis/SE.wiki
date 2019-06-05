@@ -1,6 +1,6 @@
 # Introduction
 
-SE is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
+σε.π is project to try to develop a relatively simple search engine to identify peptides based on MS/MS signals. The project is written in Python 3, with the intent of keeping the code straightforward enough to be used for tutorial purposes.
 
 The following packages must be installed in Python 3:
 
@@ -12,7 +12,7 @@ To run the software:
 1. download the file [se-install.zip](http://ftp.thegpm.org/projects/se/install/se-install.zip);
 2. unzip the file into an appropriate directory;
 3. start a terminal/command window and change directories to the new _se-install_ directory; and
-4. enter `>python3 se.py -d json/default.json -s spectra/spectra.mgf -o results/spectra.tsv`.
+4. enter `>python3 σε.π -d json/default.json -s spectra/spectra.mgf -o results/spectra.tsv`.
 
 This should create the files "spectra.tsv" and "spectra.tsv.summary" in the _results_ directory. The `>` symbol isn't typed by the user: it a conventional stand in for the end of a terminal prompt.
 
@@ -24,13 +24,13 @@ Additional kernel files are available at [http://ftp.thegpm.org/projects/se/kern
 
 # Things to keep in mind
 
-SE uses **neutral monoisotopic molecular masses rounded to the nearest millidalton** for all calculations and for specifying modifications. Therefore, the mass associated with iodoacetamide derivatization of a cysteine residue &mdash;57.021464 Da&mdash; is specified as 57021 mDa.
+σε.π uses **neutral monoisotopic molecular masses rounded to the nearest millidalton** for all calculations and for specifying modifications. Therefore, the mass associated with iodoacetamide derivatization of a cysteine residue &mdash;57.021464 Da&mdash; is specified as 57021 mDa.
 
-SE uses **kernel files rather than FASTA files** to obtain peptide sequences. A kernel file has some features of an index and a spectrum library but its main purpose is to simplify the task of calculating fragment ion masses and adapting them to the modifications specified for a particular analysis. It also allows for additional information to be passed to the identification at run time about special processing that may be desirable for a particular peptide sequence.
+σε.π uses **kernel files rather than FASTA files** to obtain peptide sequences. A kernel file has some features of an index and a spectrum library but its main purpose is to simplify the task of calculating fragment ion masses and adapting them to the modifications specified for a particular analysis. It also allows for additional information to be passed to the identification at run time about special processing that may be desirable for a particular peptide sequence.
 
-SE uses **only one core of your CPU** to carry out PSM assignments. This means that you can run multiple copies of SE simultaneously, so long as your computer has enough memory.
+σε.π uses **only one core of your CPU** to carry out PSM assignments. This means that you can run multiple copies of SE simultaneously, so long as your computer has enough memory.
 
-SE was **designed for use with data obtained from instruments that can measure parent and fragment ion masses with high accuracy**. It can be used to analyze data from other types of instruments, but the design and testing aimed at producing the best results for high accuracy measurements. Use with inherently low accuracy instruments (_e.g._ LTQ) is not recommended.
+σε.π was **designed for use with data obtained from instruments that can measure parent and fragment ion masses with high accuracy**. It can be used to analyze data from other types of instruments, but the design and testing aimed at producing the best results for high accuracy measurements. Use with inherently low accuracy instruments (_e.g._ LTQ) is not recommended.
 
 # Code organization
 The project was designed to execute the identification process in discrete steps. Each step has its methods in separate files:
@@ -41,7 +41,7 @@ The project was designed to execute the identification process in discrete steps
 4. perform the identification scoring algorithm (_perform_ids.py_); and
 5. output the results and perform statistical filtering (_display_ids.py_).
 
-The sequencing of these steps and passing information from one step to the next is done in the _main()_ method of _se.py_.
+The sequencing of these steps and passing information from one step to the next is done in the _main()_ method of _σε.π_.
 
 ## load_params.py
 
