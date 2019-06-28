@@ -5,6 +5,7 @@
 Notes:
 <ol>
 <li>Changed project name from SE to σε.π.</li>
+<li>Added code for open modification (wide) searching.</li>
 </ol>
 
 ## 2019.06.01.3
